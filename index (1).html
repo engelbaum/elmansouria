@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visitez El Mansouria – Destination balnéaire entre mer et authenticité</title>
+    <meta
+      name="description"
+      content="Découvrez El Mansouria au Maroc : plages dorées, sports nautiques, détente en famille et authenticité marocaine entre Casablanca et Rabat. Conseils, activités, hébergements et infos pratiques." />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <h2>El Mansouria</h2>
+        </div>
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item">
+            <a href="#accueil" class="nav-link">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a href="#decouvrir" class="nav-link">Découvrir</a>
+          </li>
+          <li class="nav-item">
+            <a href="#a-faire" class="nav-link">À faire</a>
+          </li>
+          <li class="nav-item">
+            <a href="#plages" class="nav-link">Plages</a>
+          </li>
+          <li class="nav-item">
+            <a href="#galerie" class="nav-link">Galerie</a>
+          </li>
+          <li class="nav-item">
+            <a href="#infos" class="nav-link">Infos pratiques</a>
+          </li>
+          <li class="nav-item">
+            <a href="#planifier" class="nav-link reservation-btn">Planifier</a>
+          </li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">🌊 Visitez El Mansouria</h1>
+        <p class="hero-subtitle">Entre Casablanca et Rabat : mer, soleil et authenticité</p>
+        <p class="hero-description">
+          Plages dorées, activités nautiques, balades en bord d'océan et hospitalité marocaine. El Mansouria vous attend.
+        </p>
+        <div class="hero-buttons">
+          <a href="#decouvrir" class="btn btn-primary">Découvrir la ville</a>
+          <a href="#planifier" class="btn btn-secondary">Planifier votre visite</a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </section>
+
+    <!-- About / Decouvrir Section -->
+    <section id="decouvrir" class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2 class="section-title">Pourquoi El Mansouria ?</h2>
+            <p class="about-description">
+              Station balnéaire à taille humaine, El Mansouria séduit par son rythme paisible, ses longues plages et sa proximité avec les grands centres culturels. C’est l’escapade idéale pour un week‑end détente ou des vacances en famille.
+            </p>
+            <div class="about-features">
+              <div class="feature">
+                <i class="fas fa-water"></i>
+                <div>
+                  <h4>Plages et Océan</h4>
+                  <p>Grands espaces de sable fin, spots pour surf et paddle</p>
+                </div>
+              </div>
+              <div class="feature">
+                <i class="fas fa-leaf"></i>
+                <div>
+                  <h4>Nature Préservée</h4>
+                  <p>Balades côtières, couchers de soleil, air marin</p>
+                </div>
+              </div>
+              <div class="feature">
+                <i class="fas fa-mosque"></i>
+                <div>
+                  <h4>Culture & Traditions</h4>
+                  <p>Ambiance marocaine chaleureuse, artisanat et gastronomie</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <div class="image-placeholder">
+              <i class="fas fa-umbrella-beach"></i>
+              <p><img src="photos/plage.png" alt="Plage d'El Mansouria" /></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- À faire Section (ancien Menu) -->
+    <section id="a-faire" class="menu">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">À voir & À faire</h2>
+          <p class="section-subtitle">
+            Activités pour tous les âges et toutes les envies
+          </p>
+        </div>
+
+        <div class="menu-tabs">
+          <button class="tab-btn active" data-tab="plages-tab">Plages</button>
+          <button class="tab-btn" data-tab="nature">Nature</button>
+          <button class="tab-btn" data-tab="activites">Activités</button>
+          <button class="tab-btn" data-tab="saveurs">Saveurs locales</button>
+        </div>
+
+        <div class="menu-content">
+          <!-- Plages -->
+          <div class="menu-category active" id="plages-tab">
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="item-info">
+                  <h4>Plage centrale d'El Mansouria</h4>
+                  <p>Grande étendue de sable, idéale pour la baignade et la détente en famille.</p>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <h4>Spots de surf & paddle</h4>
+                  <p>Vagues régulières selon la saison, location de matériel à proximité.</p>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <h4>Couchers de soleil</h4>
+                  <p>Points de vue sublimes pour des photos mémorables en fin de journée.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Nature -->
+          <div class="menu-category" id="nature">
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="item-info">
+                  <h4>Balades côtières</h4>
+                  <p>Promenades le long de l’océan, brise marine et paysages apaisants.</p>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <h4>Espaces verts</h4>
+                  <p>Coins tranquilles pour pique‑niques et moments de repos.</p>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <h4>Observation</h4>
+                  <p>Faune et ambiances marines à découvrir selon les saisons.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Activités -->
+          <div class="menu-category" id="activites">
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="item-info">
+                  <h4>Sports nautiques</h4>
+                  <p>Surf, bodyboard, paddle, pêche au bord de mer.</p>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <h4>Excursions à la journée</h4>
+                  <p>Casablanca, Rabat, Mohammédia : culture, médinas et corniches.</p>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <h4>Bien‑être & détente</h4>
+                  <p>Hammams, spas et séances de yoga face à l’océan (selon disponibilité).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Saveurs locales -->
+          <div class="menu-category" id="saveurs">
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="item-info">
+                  <h4>Poissons & fruits de mer</h4>
+                  <p>Restaurants de bord de mer, grillades et spécialités marocaines.</p>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <h4>Marchés & souks</h4>
+                  <p>Produits frais, épices et artisanat local à découvrir.</p>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <h4>Thé à la menthe</h4>
+                  <p>Pause incontournable pour savourer l’hospitalité marocaine.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plages / Focus Section (ancien Chef) -->
+    <section id="plages" class="chef">
+      <div class="container">
+        <div class="chef-content">
+          <div class="chef-image">
+            <div class="image-placeholder">
+              <i class="fas fa-water"></i>
+              <p><img src="photos/cote.png" alt="Côte et plages d'El Mansouria" /></p>
+            </div>
+          </div>
+          <div class="chef-info">
+            <h2 class="section-title">Les plages d’El Mansouria</h2>
+            <p class="chef-title">Sable fin, eau atlantique et horizon ouvert</p>
+            <p class="chef-description">
+              De longues plages accessibles, idéales pour se baigner, marcher les pieds dans l’eau ou simplement profiter du soleil. En saison, certaines zones proposent des activités nautiques et des snacks de plage.
+            </p>
+            <div class="chef-achievements">
+              <div class="achievement">
+                <i class="fas fa-sun"></i>
+                <span>Idéales pour les familles</span>
+              </div>
+              <div class="achievement">
+                <i class="fas fa-sailboat"></i>
+                <span>Activités nautiques à proximité</span>
+              </div>
+              <div class="achievement">
+                <i class="fas fa-camera"></i>
+                <span>Spots photo au coucher du soleil</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galerie Section -->
+    <section id="galerie" class="gallery">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Galerie</h2>
+          <p class="section-subtitle">
+            El Mansouria en images
+          </p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <div class="image-placeholder">
+              <i class="fas fa-camera"></i>
+              <p><img src="photos/ChatGPT Image 1 sept. 2025, 20_25_30.png" alt="Plage de sable à El Mansouria" /></p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="image-placeholder">
+              <i class="fas fa-camera"></i>
+              <p><img src="photos/ac.png" alt="Activités nautiques à El Mansouria" /></p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="image-placeholder">
+              <i class="fas fa-camera"></i>
+              <p><img src="photos/couche.jpg" alt="Coucher de soleil sur l'océan" /></p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="image-placeholder">
+              <i class="fas fa-camera"></i>
+              <p><img src="photos/gastronomie.png" alt="Gastronomie locale" /></p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="image-placeholder">
+              <i class="fas fa-camera"></i>
+              <p><img src="photos/blade.png" alt="Balade côtière" /></p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="image-placeholder">
+              <i class="fas fa-camera"></i>
+              <p><img src="photos/artisanat.png" alt="Artisanat et marchés" /></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planifier Section (ancienne Réservation) -->
+    <section id="planifier" class="reservation">
+      <div class="container">
+        <div class="reservation-content">
+          <div class="reservation-info">
+            <h2 class="section-title">Planifier votre séjour</h2>
+            <p class="reservation-description">
+              Dites‑nous vos dates et vos envies : nous vous envoyons une sélection d’activités, d’hébergements et de bonnes adresses à El Mansouria et aux alentours.
+            </p>
+            <div class="reservation-details">
+              <div class="detail">
+                <i class="fas fa-calendar-alt"></i>
+                <div>
+                  <h4>Périodes conseillées</h4>
+                  <p>Printemps et été pour la plage, automne en douceur.</p>
+                </div>
+              </div>
+              <div class="detail">
+                <i class="fas fa-route"></i>
+                <div>
+                  <h4>Accès</h4>
+                  <p>À ~1h de Casablanca et ~1h30 de Rabat (selon trafic).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="reservation-form">
+            <form class="form">
+              <div class="form-group">
+                <label for="name">Nom complet</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Téléphone</label>
+                <input type="tel" id="phone" name="phone" />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="date">Dates souhaitées</label>
+                  <input type="date" id="date" name="date" />
+                </div>
+                <div class="form-group">
+                  <label for="nights">Durée</label>
+                  <select id="nights" name="nights">
+                    <option value="weekend">Week‑end</option>
+                    <option value="3-5">3 – 5 jours</option>
+                    <option value="6-10">6 – 10 jours</option>
+                    <option value="10+">10+ jours</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="message">Vos centres d’intérêt</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Plage, surf, gastronomie, balades, sorties proches…"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Recevoir des suggestions
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infos Pratiques (ancien Contact) -->
+    <section id="infos" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Infos pratiques</h2>
+          <p class="section-subtitle">Contact & Localisation</p>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Localisation</h4>
+                <p>El Mansouria, Province de Benslimane<br />Région Casablanca‑Settat, Maroc</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Téléphone (office local)</h4>
+                <p>+212 (0) ———— <small>(ajoutez votre numéro)</small></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <p>contact@elmansouria.ma <small>(exemple)</small></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h4>Quand venir ?</h4>
+                <p>
+                  Avril → octobre pour la baignade<br />
+                  Toute l’année pour les balades et la détente
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-map">
+            <div class="map-placeholder">
+              <i class="fas fa-map"></i>
+              <p>Carte interactive</p>
+              <small>Ajoutez une carte Google Maps centrée sur El Mansouria</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>El Mansouria – Destination</h3>
+            <p>
+              Une halte balnéaire marocaine où la mer rencontre la sérénité. Inspirez‑vous, respirez, profitez.
+            </p>
+            <div class="social-links">
+              <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="#accueil">Accueil</a></li>
+              <li><a href="#decouvrir">Découvrir</a></li>
+              <li><a href="#a-faire">À faire</a></li>
+              <li><a href="#plages">Plages</a></li>
+              <li><a href="#galerie">Galerie</a></li>
+              <li><a href="#infos">Infos pratiques</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Ressources</h4>
+            <ul class="footer-links">
+              <li><a href="#">Mentions légales</a></li>
+              <li><a href="#">Politique de confidentialité</a></li>
+              <li><a href="#">Conditions générales</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <div class="footer-contact">
+              <p>
+                <i class="fas fa-map-marker-alt"></i> El Mansouria, Province de Benslimane, Maroc
+              </p>
+              <p><i class="fas fa-envelope"></i> contact@elmansouria.ma</p>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 El Mansouria. Tous droits réservés.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
